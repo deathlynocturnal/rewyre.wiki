@@ -13,8 +13,8 @@ import { Framework } from 'rewyre';
 		port: 8080,
 	});
 
-	// The first param is the URL path and the last param is the folder path.
-	application.useStatic('/public', '../public');
+	// The first param is the folder path and the last param is the URL prefix, this is optional and can be left out to use the base path.
+	application.useStatic('../public', '/public');
 
 	await application.start();
 })();
