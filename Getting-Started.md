@@ -97,7 +97,3 @@ import { Framework } from 'rewyre';
 	await application.start();
 })();
 ```
-
-<hr style="height: 0; border: none; border-bottom: 2px solid white; padding-top: 15px;" />
-<a href="https://github.com/dannysmc95/rewyre/blob/master/docs/1.Introduction.md" style="display: block; text-align: left; float: left;">Previous (Introduction)</a>
-<a href="https://github.com/dannysmc95/rewyre/blob/master/docs/3.CreateController.md" style="display: block; text-align: right; float: right;">Next (Create a Controller)</a>
