@@ -57,7 +57,7 @@ The below will give you two new commands to add to the scripts section of the `p
 ```json
 "scripts": {
 	"start": "node --max_old_space_size=2048 ./dist/application.js",
-	"build": "rm -rf lib/ && node_modules/.bin/tsc",
+	"build": "rm -rf dist/ && node_modules/.bin/tsc",
 	"dev": "node -r ts-node/register --max_old_space_size=2048 ./src/application.ts",
 }
 ```
