@@ -1,6 +1,6 @@
 # Introduction
 
-Firstly, welcome to the rewyre documentation, the docs folder contains a series of markdown files to document the structure of an application, in this guide we shall build the basic to-do demo in the `/test` directory and in each stage I shall explain what, how and why to the whole process. Before we can do that we need to discuss some basic naming conventions and processes on how it works.
+Firstly, welcome to the rewyre documentation, in this guide we shall build the basic to-do demo in the `/test` directory and in each stage I shall explain what, how and why to the whole process. Before we can do that we need to discuss some basic naming conventions and processes on how it works.
 
 Throughout this demo all examples will be done in TypeScript as it is the suggested language to use, but you can use JavaScript as the library is compiled to JavaScript with the TypeScript definitions.
 
@@ -18,7 +18,7 @@ You can have many classes and each class can be prefixed, so you can prefix a cl
 
 ## Models
 
-A model is a class that relates to a specific collection, the actual `@Model` decorator just augments the class adding a model definition and some other properties, then when you extend the `AbstractController`, you then have access to all the pre-defined wrapper methods for inserting, updating and deleting, the insert functions actually validate the model design against the record being given before upload, this is to to enforce the structure and you can call the validate function manually as well.
+A model is a class that relates to a specific collection, the actual `@Model` decorator just augments the class adding a model definition and some other properties, then when you extend the `AbstractModel`, you then have access to all the pre-defined wrapper methods for inserting, updating and deleting, the insert functions actually validate the model design against the record being given before upload, this is to to enforce the structure and you can call the validate function manually as well.
 
 A model can get injected to a controller or a service using the `@Inject` decorator, which you would apply the same name you give to the model, once you do this you then need to add a property to your class with the same name, that defines your model, this helps with type checking and hinting.
 
