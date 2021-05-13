@@ -4,7 +4,7 @@ Firstly, welcome to the rewyre documentation, in this guide we shall build the b
 
 Throughout this demo all examples will be done in TypeScript as it is the suggested language to use, but you can use JavaScript as the library is compiled to JavaScript with the TypeScript definitions.
 
-<br />
+<br><br>
 
 ## Controllers
 
@@ -14,7 +14,7 @@ You can have many classes and each class can be prefixed, so you can prefix a cl
 
 > **Routing Notes:** If you want to have no prefix for a certain controller, for example you're making a website, then you may want to use the `/<route>` path, instead of `/<prefix>/<route>` so you can set either the prefix or the route path to `/` which will nullify it, so example to create an about us page, available at: `/about-us` then you can set the controller's prefix to: `/` and the route path as `/about-us` and if you want to use the domain directly, you can also set the route path to `/` which means it will do: `//` which rewyre rewrites as: `/` meaning you can get to the domain, useful if you are using rewyre to serve HTML. Last point regarding this is if you have an account section which you want to me: `/account` and you want to make sure all code is together, you can set the controller prefix to: `/account` and then set the route path to `/` which turns into: `/account/` or `/account`.
 
-<br />
+<br><br>
 
 ## Models
 
@@ -24,7 +24,7 @@ A model can get injected to a controller or a service using the `@Inject` decora
 
 > **Naming Notes:** When naming your models be aware that rewyre does not handle models and providers that share the same name, there is a plan to add this, but it does not exist yet, so when naming your models or providers (or any other injectable classes).
 
-<br />
+<br><br>
 
 ## Providers
 
@@ -32,7 +32,7 @@ A provider is a helper class that can be instantiated for each instance or insta
 
 > **Naming Notes:** Again, same issue as models, when naming providers and models, make sure that none share a unique name, otherwise injecting the same two classes with the same name will fail.
 
-<br />
+<br><br>
 
 ## Services
 
@@ -40,7 +40,7 @@ A service is a scheduled task that runs every X amount of seconds, you create a 
 
 > **Schedule Notes:** When creating a service, remember it will run a timer based on the time that the service was actually scheduled, meaning if you have a schedule for every hour, it will run an hour after the time you launched the application.
 
-<br />
+<br><br>
 
 ## State
 

@@ -10,7 +10,7 @@ mkdir ./src/service
 touch ./src/service/example.ts
 ```
 
-<br />
+<br><br>
 
 **2. Create the service code.**  
 The below is a simple example of creating a service, the interface `IService` defines the structure of the
@@ -36,7 +36,7 @@ export class ExampleService extends AbstractService implements IService {
 }
 ```
 
-<br />
+<br><br>
 
 **3. Register the service.**  
 So we have a service, but we have not registered it, so let's go back to our `./src/application.ts` file and register it.
@@ -53,9 +53,18 @@ import { ExampleService } from '../service/example';
 (async () => {
 
 	const application: Framework = new Framework({
-		db_enable: true,
-		db_database: 'demo-rewyre-app',
 		port: 8080,
+		database: true,
+		databases: [
+			{
+				unique: 'main',
+				host: 'localhost',
+				port: 27017,
+				name: 'demo-rewyre-app',
+				driver: Drivers.MONGO,
+				default: true,
+			},
+		],
 	});
 
 	// Register the class.

@@ -2,6 +2,8 @@
 
 This section will describe building a model for the people object.
 
+<br><br>
+
 **1. Create the structure.**  
 The below will create a new folder: `./src/model` and then add a file: `./src/model/people.ts`.
 
@@ -9,6 +11,8 @@ The below will create a new folder: `./src/model` and then add a file: `./src/mo
 mkdir ./src/model
 touch ./src/model/people.ts
 ```
+
+<br><br>
 
 **2. Create the model code.**  
 The below is an example of a model and expects you add the code into the `./src/model/people.ts` file.
@@ -28,6 +32,8 @@ export class PeopleModel extends AbstractModel {}
 As you can see the extended class contains a series of pre-defined sets of data, so if you want to add more control, you can create new functions (or overriding) in the above class.
 
 > You can access the mongo collection using: `this.collection` inside any method inside the above class.
+
+<br><br>
 
 **3. Inject the model to our controller.**  
 The below code will amend the controller we made in the previous example to support the model instead, you will see we have removed the people object.
@@ -73,7 +79,7 @@ export class PeopleController extends AbstractController {
 }
 ```
 
-<br />
+<br><br>
 
 **4. Register the model.**  
 So we have a model, but we have not registered it, so let's go back to our `./src/application.ts` file and register it.
@@ -88,9 +94,18 @@ import { PeopleModel } from '../model/people';
 (async () => {
 
 	const application: Framework = new Framework({
-		db_enable: true,
-		db_database: 'demo-rewyre-app',
 		port: 8080,
+		database: true,
+		databases: [
+			{
+				unique: 'main',
+				host: 'localhost',
+				port: 27017,
+				name: 'demo-rewyre-app',
+				driver: Drivers.MONGO,
+				default: true,
+			},
+		],
 	});
 
 	// Register the class.
@@ -99,3 +114,9 @@ import { PeopleModel } from '../model/people';
 	await application.start();
 });
 ```
+
+<br><br>
+
+## Using Other/Custom Drivers.
+
+To use a custom or non-default driver, the fourth parameter should be the unique name from the config., example

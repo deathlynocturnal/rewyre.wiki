@@ -10,7 +10,7 @@ mkdir ./src/provider
 touch ./src/provider/logger.ts
 ```
 
-<br />
+<br><br>
 
 **2. Create the provider code.**  
 The below is a simple example of creating a shared function that all controllers can use, I am going to use the built in logger class and use that, FYI this logger class is very basic at the moment and simply prints information, add the below into the new file.
@@ -46,7 +46,7 @@ export class LoggerProvider extends AbstractProvider {
 }
 ```
 
-<br />
+<br><br>
 
 **3. Update the controller.**  
 Below we are going to amend the `./src/controller/people.ts` file, and we will log everytime a request for the list of people is processed.
@@ -93,7 +93,7 @@ export class PeopleController extends AbstractController {
 }
 ```
 
-<br />
+<br><br>
 
 **4. Register the provider.**  
 So we have a provider, but we have not registered it, so let's go back to our `./src/application.ts` file and register it.
@@ -109,9 +109,18 @@ import { LoggerProvider } from '../provider/logger';
 (async () => {
 
 	const application: Framework = new Framework({
-		db_enable: true,
-		db_database: 'demo-rewyre-app',
 		port: 8080,
+		database: true,
+		databases: [
+			{
+				unique: 'main',
+				host: 'localhost',
+				port: 27017,
+				name: 'demo-rewyre-app',
+				driver: Drivers.MONGO,
+				default: true,
+			},
+		],
 	});
 
 	// Register the class.

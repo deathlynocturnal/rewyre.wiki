@@ -5,6 +5,7 @@
 * [Home](https://github.com/dannysmc95/rewyre/wiki)
 * [Introduction](https://github.com/dannysmc95/rewyre/wiki/Introduction)
 * [Getting Started](https://github.com/dannysmc95/rewyre/wiki/Getting-Started)
+* [Configuration](https://github.com/dannysmc95/rewyre/wiki/Configuration)
 * [Extending](https://github.com/dannysmc95/rewyre/wiki/Extending)
 * [CLI](https://github.com/dannysmc95/rewyre/wiki/CLI)
 * Features Explained
@@ -13,6 +14,7 @@
 	* [Middleware Support](https://github.com/dannysmc95/rewyre/wiki/Middleware-Support)
 	* [Static Assets](https://github.com/dannysmc95/rewyre/wiki/Static-Assets)
 	* [Controllers & Routes](https://github.com/dannysmc95/rewyre/wiki/Controllers)
+	* [Database Drivers](https://github.com/dannysmc95/rewyre/wiki/Database-Drivers)
 	* [Models](https://github.com/dannysmc95/rewyre/wiki/Models)
 	* [Injections](https://github.com/dannysmc95/rewyre/wiki/Injections)
 	* [Services](https://github.com/dannysmc95/rewyre/wiki/Services)

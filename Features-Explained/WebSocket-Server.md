@@ -4,6 +4,8 @@ The WebSocket server that is in use, is the [ws](https://www.npmjs.com/package/w
 
 The WebSocket support has two types for permissions, this is `full` which allows WebSocket access to all controllers and all methods, or `partial` which means for a controller and/or method to be allowed, you must enable WebSocket support in each controller and class, you can do this by adding true as the third argument to the `@Controller()` or `@Route()` decorators. In this example we will just use full access.
 
+<br><br>
+
 **1. Enable WebSocket support.**  
 The below we shall add the extra options to the application config, and then define the path, by default websocket is disabled and the default websocket path is: `/ws`.
 
@@ -17,10 +19,19 @@ import { ExampleService } from '../service/example';
 (async () => {
 
 	const application: Framework = new Framework({
-		db_enable: true,
-		db_database: 'demo-rewyre-app',
 		port: 8080,
-		ws_enable: true,	// Enabled WebSocket, the default path and access is fine.
+		websocket: true,	// Enabled WebSocket, the default path and access is fine.
+		database: true,
+		databases: [
+			{
+				unique: 'main',
+				host: 'localhost',
+				port: 27017,
+				name: 'demo-rewyre-app',
+				driver: Drivers.MONGO,
+				default: true,
+			},
+		],
 	});
 
 	application.register([ PeopleController, PeopleModel, LoggerProvider, ExampleService ]);
@@ -28,6 +39,8 @@ import { ExampleService } from '../service/example';
 	await application.start();
 });
 ```
+
+<br><br>
 
 **2. Write some front-end code and test it.**  
 The below is a very simple example to create a connection, we are assuming this is running on localhost and so is the code below. As you will see we use the namespace and the method instead to access controller methods, this is to make sure the router can find the right controller and route, and uses standard error checking.

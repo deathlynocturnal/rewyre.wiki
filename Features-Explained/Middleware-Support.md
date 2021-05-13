@@ -9,8 +9,6 @@ import { Request, Response, NextFunction } from 'express';
 (async () => {
 
 	const application: Framework = new Framework({
-		db_enable: true,
-		db_database: 'demo-rewyre-app',
 		port: 8080,
 	});
 

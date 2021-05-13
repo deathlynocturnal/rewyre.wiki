@@ -84,12 +84,8 @@ import { Framework } from 'rewyre';
 // await functions and it's easier to do it like the below.
 (async () => {
 
-	// Let's create our application instance, we will override the default `3000` port and use `8080`
-	// and then we shall define the database, by default this will use: `rewyre-application`, for more
-	// information about the settings, see the additional help in the docs.
+	// Let's create our application instance, we will override the default `3000` port and use `8080`.
 	const application: Framework = new Framework({
-		db_enable: true,
-		db_database: 'demo-rewyre-app',
 		port: 8080,
 	});
 

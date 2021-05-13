@@ -2,13 +2,19 @@
 
 The framework is only a base line that will in time have more out-of-the-box features added, therefore there may be functionality that you need, but is yet to be implemented. If this is the case, then there are a few routes you can take.
 
+<br><br>
+
 ## Framework Exports
 
 The framework exports ALL classes, enums and interfaces, therefore with a bit of dexterity you would potentially be able to re-create the rewyre framework to do what you specifically need.
 
+<br><br>
+
 ## Contributing
 
 If you feel that the features you need that do not exist, are potentially useful for not just you but anyone, then feel free to fork the project and add your own features, pull requests will be discussed, checked and if all good, then merged.
+
+<br><br>
 
 ## Plugins (In Development)
 

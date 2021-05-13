@@ -1,5 +1,9 @@
 # CLI (Command Line Interface)
 
-There is a CLI in the works that can bootstrap an application for you, similar to the `@vue/cli` package for VueJS.
+There is a CLI in the works that will bootstrap an application for you, similar to the `@vue/cli` package for VueJS.
+This will be released as part of my company project under `@symbux/cli` and is currently in progress.
 
-The CLI will have various controls, but mainly it will allow you to define the folder, language, defaults, eslint support, and the CLI will support creating controllers, models, and more with a simple command.
+## Planned Features
+
+* Bootstrap an application from questions asked like (eslint support, folder, defaults, database information, custom drivers).
+* Support for creating modules from a simple command.

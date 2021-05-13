@@ -2,6 +2,8 @@
 
 The global state, is an accessible dot notation lookup module for all models, controllers, providers and services, the state is loaded in memory and **periodically flushed** to the database or file every **30 seconds** by default, this can be amended within the framework configuration. If you want to increase then, please be aware that of course flushing quicker could slow down the database database depending on the size of the state.
 
+<br><br>
+
 ## Retrieving Data
 
 The state is a single object that uses a dot-notation lookup, for example, say this is your state:
@@ -47,7 +49,7 @@ const email: string = this.state.getStateObject().sessions['42930374'].email;
 
 But we suggest using the dot-notation for a cleaner and easier developing experience, but it's all down to personal preference.
 
-<br />
+<br><br>
 
 ## Inserting Data
 
@@ -69,5 +71,3 @@ this.state.set('sessions.42930374.email', 'thomas.smith2@example.com');
 ```
 
 > **IMPORTANT** If the dot notation goes to a property that does not exist,it will throw an error, so make sure to create the object before trying to access it.
-
-<br />

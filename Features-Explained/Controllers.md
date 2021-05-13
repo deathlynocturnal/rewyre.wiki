@@ -10,7 +10,7 @@ mkdir ./src/controller
 touch ./src/controller/people.ts
 ```
 
-<br />
+<br><br>
 
 **2. Let's create our controller.**  
 The below will create our first controller and explain what is happening, add the below to your `./src/controller/people.ts` file.
@@ -70,13 +70,15 @@ export class PeopleController extends AbstractController {
 }
 ```
 
-<br />
+<br><br>
 
 **3. Register the controller.**  
 So we have a controller, but we have not registered it, so let's go back to our `./src/application.ts` file and register it.
 
+> Note the new (v2) database structure to define our database.
+
 ```typescript
-import { Framework } from 'rewyre';
+import { Framework, Drivers } from 'rewyre';
 
 // Import the controller.
 import { PeopleController } from '../controller/people';
@@ -84,9 +86,18 @@ import { PeopleController } from '../controller/people';
 (async () => {
 
 	const application: Framework = new Framework({
-		db_enable: true,
-		db_database: 'demo-rewyre-app',
 		port: 8080,
+		database: true,
+		databases: [
+			{
+				unique: 'main',
+				host: 'localhost',
+				port: 27017,
+				name: 'demo-rewyre-app',
+				driver: Drivers.MONGO,
+				default: true,
+			},
+		],
 	});
 
 	// Register the class.
