@@ -2,8 +2,6 @@
 
 Below defines the configuration options.
 
-<br><br>
-
 ## Framework Configuration Options.
 
 | Option | Description | Type | Default |
