@@ -2,7 +2,7 @@
 
 Below defines the configuration options.
 
-## Framework Configuration Options.
+### Framework Configuration Options.
 
 | Option | Description | Type | Default |
 | - | - | - | - |
@@ -18,7 +18,7 @@ Below defines the configuration options.
 
 <br><br>
 
-## Database Options
+### Database Options
 
 The `databases` option should contain an array of objects and each object should follow the below.
 
