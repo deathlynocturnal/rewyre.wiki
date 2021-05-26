@@ -129,3 +129,4 @@ To use a custom or non-default driver, the fourth parameter should be the unique
 	position: 'string',
 }, 'my_custom_driver')
 export class PeopleModel extends AbstractModel {}
+```
