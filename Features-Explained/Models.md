@@ -119,4 +119,13 @@ import { PeopleModel } from '../model/people';
 
 ## Using Other/Custom Drivers.
 
-To use a custom or non-default driver, the fourth parameter should be the unique name from the config., example
+To use a custom or non-default driver, the fourth parameter should be the unique name from the config, example:
+
+```typescript
+@Model('people', 'general', {
+	id: 'string',
+	name: 'string',
+	email: 'string',
+	position: 'string',
+}, 'my_custom_driver')
+export class PeopleModel extends AbstractModel {}
