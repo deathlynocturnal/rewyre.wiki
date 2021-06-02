@@ -21,6 +21,7 @@
 	* [Providers](https://github.com/dannysmc95/rewyre/wiki/Providers)
 	* [State](https://github.com/dannysmc95/rewyre/wiki/State)
 	* [Authentication Guards](https://github.com/dannysmc95/rewyre/wiki/Authentication-Guards)
+	* [Custom Loggers](https://github.com/dannysmc95/rewyre/wiki/Custom-Loggers)
 	* [Framework Hooks](https://github.com/dannysmc95/rewyre/wiki/Framework-Hooks)
 	* [Plugins](https://github.com/dannysmc95/rewyre/wiki/Plugins)
 * [Built-In Providers](https://github.com/dannysmc95/rewyre/wiki/BuiltIn-Providers)
