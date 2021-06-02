@@ -91,7 +91,7 @@ export class HelloController extends AbstractController {
 
 | Function | Params | Description | Return |
 | - | - | - | - |
-| `broadcast` | `message: string | subscriptions?: Array` | Broadcasts a raw message as a string to all connected clients, optional subscriptions array can be given to broadcast to only specific connections with specific subscriptions. | `boolean` |
+| `broadcast` | `message: string, subscriptions?: Array` | Broadcasts a raw message as a string to all connected clients, optional subscriptions array can be given to broadcast to only specific connections with specific subscriptions. | `boolean` |
 | `send` | `id: string, message: string` | Sends a raw string to a specific client, ID is the `sec-websocket-key`. | `boolean` |
 | `createPacket` | `command: string, content: any` | Creates a packet that can then be sent with the packet specific commands below, a packet is a way of structuring data, and is the same structure expected by the framework. | `IPacket` |
 | `sendPacket` | `id: string, packet: IPacket` | Sends an IPacket instance to a specific client, ID is the `sec-websocket-key`. | `boolean` |
