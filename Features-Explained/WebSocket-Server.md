@@ -91,7 +91,7 @@ export class HelloController extends AbstractController {
 
 | Function | Params | Description | Return |
 | - | - | - | - |
-| `broadcast` | `message: string | subscriptions?: Array<string>` | Broadcasts a raw message as a string to all connected clients, optional subscriptions array can be given to broadcast to only specific connections with specific subscriptions. | `boolean` |
+| `broadcast` | `message: string | subscriptions?: Array` | Broadcasts a raw message as a string to all connected clients, optional subscriptions array can be given to broadcast to only specific connections with specific subscriptions. | `boolean` |
 | `send` | `id: string, message: string` | Sends a raw string to a specific client, ID is the `sec-websocket-key`. | `boolean` |
 | `createPacket` | `command: string, content: any` | Creates a packet that can then be sent with the packet specific commands below, a packet is a way of structuring data, and is the same structure expected by the framework. | `IPacket` |
 | `sendPacket` | `id: string, packet: IPacket` | Sends an IPacket instance to a specific client, ID is the `sec-websocket-key`. | `boolean` |
@@ -99,8 +99,8 @@ export class HelloController extends AbstractController {
 | `addSubscription` | `id: string, subscription: string` | Adds a subscription to a client identified by the `sec-websocket-key`, a subscription is a simple string. | `boolean` |
 | `removeSubscription` | `id: string, subscription: string` | Removes a subscription to a client identified by the `sec-websocket-key`, a subscription is a simple string. | `boolean` |
 | `hasSubscription` | `id: string, subscription: string` | Checks if the user has a specific subscription, identified by `sec-websocket-key`. | `boolean` |
-| `getSubscriptions` | `id: string` | Gets a list of all subscriptions a connection currently has assigned, identified by `sec-websocket-key`. | `Array<string> | false` |
+| `getSubscriptions` | `id: string` | Gets a list of all subscriptions a connection currently has assigned, identified by `sec-websocket-key`. | `Array` | false` |
 | `setSessionItem` | `id: string, key: string, value: any` | Sets a session key and value to an ID (`sec-websocket-key`) for that user, all data is deleted on disconnect of the connection. | `boolean` |
 | `getSessionItem` | `id: string, key: string` | Gets a session key and value to an ID (`sec-websocket-key`) for that user, all data is deleted on disconnect of the connection. | `any` |
 | `hasSessionItem` | `id: string, key: string` | Checks if a session key for a user by ID (`sec-websocket-key`) exists, this is checked by not undefined. | `boolean` |
-| `getSessionKeys` | `id: string` | Gets an array of session keys for the connection identified by `sec-websocket-key`. | `Array<string> | false` |
+| `getSessionKeys` | `id: string` | Gets an array of session keys for the connection identified by `sec-websocket-key`. | `Array` | false` |
